@@ -1,0 +1,100 @@
+================================================================================
+Next.js Output Mode Benchmark Report
+================================================================================
+
+Generated: 2025-12-11T13:13:13.755Z
+
+1. no-deps-default-cached
+--------------------------------------------------------------------------------
+   Build time:            2.55s
+   .next size:             5.67 MB
+   node_modules size:      424.96 MB
+   Total deployment size:  430.63 MB
+
+2. no-deps-default-uncached
+--------------------------------------------------------------------------------
+   Build time:            3.04s
+   .next size:             5.67 MB
+   node_modules size:      424.96 MB
+   Total deployment size:  430.63 MB
+
+3. no-deps-standalone-cached
+--------------------------------------------------------------------------------
+   Build time:            3.71s
+   .next size:             57.84 MB
+   node_modules size:      N/A
+   Total deployment size:  57.84 MB
+
+4. no-deps-standalone-uncached
+--------------------------------------------------------------------------------
+   Build time:            4.01s
+   .next size:             57.84 MB
+   node_modules size:      N/A
+   Total deployment size:  57.84 MB
+
+5. heavy-deps-default-cached
+--------------------------------------------------------------------------------
+   Build time:            2.56s
+   .next size:             5.67 MB
+   node_modules size:      706.14 MB
+   Total deployment size:  711.80 MB
+
+6. heavy-deps-default-uncached
+--------------------------------------------------------------------------------
+   Build time:            3.06s
+   .next size:             5.67 MB
+   node_modules size:      706.14 MB
+   Total deployment size:  711.80 MB
+
+7. heavy-deps-standalone-cached
+--------------------------------------------------------------------------------
+   Build time:            3.69s
+   .next size:             57.84 MB
+   node_modules size:      N/A
+   Total deployment size:  57.84 MB
+
+8. heavy-deps-standalone-uncached
+--------------------------------------------------------------------------------
+   Build time:            4.09s
+   .next size:             57.84 MB
+   node_modules size:      N/A
+   Total deployment size:  57.84 MB
+
+================================================================================
+Summary
+================================================================================
+
+No Deps - Default:
+  Deployment size (.next + node_modules):  430.63 MB
+  Cached build time:   2.55s
+  Uncached build time: 3.04s
+
+No Deps - Standalone:
+  Deployment size (.next/standalone):  57.84 MB
+  Cached build time:   3.71s
+  Uncached build time: 4.01s
+
+Heavy Deps - Default:
+  Deployment size (.next + node_modules):  711.80 MB
+  Cached build time:   2.56s
+  Uncached build time: 3.06s
+
+Heavy Deps - Standalone:
+  Deployment size (.next/standalone):  57.84 MB
+  Cached build time:   3.69s
+  Uncached build time: 4.09s
+
+Default vs Standalone Comparison:
+  No Deps:
+    Default:    430.63 MB
+    Standalone: 57.84 MB
+    Difference: -381740 KB
+  Heavy Deps:
+    Default:    711.80 MB
+    Standalone: 57.84 MB
+    Difference: -669664 KB
+
+Impact of Dependencies:
+  Default mode:    281.18 MB increase
+  Standalone mode: 0 KB increase
+
